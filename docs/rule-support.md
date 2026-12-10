@@ -1,6 +1,6 @@
 # Rule Support Table
 
-The supported `buf.validate` schema version is **1.2.2**. `conformant` means the official conformance suite is checked continuously. `implemented` means the feature is implemented, but compatibility across the whole area is not guaranteed.
+The supported `buf.validate` schema version is **1.3.0**. `conformant` means the official conformance suite is checked continuously. `implemented` means the feature is implemented, but compatibility across the whole area is not guaranteed.
 
 | Area | Status | Coverage |
 | --- | --- | --- |

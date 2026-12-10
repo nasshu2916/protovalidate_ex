@@ -34,9 +34,13 @@ fi
 mkdir -p "$extract_dir"
 tar -xzf "$archive_path" -C "$extract_dir"
 
-schema_dir="$extract_dir/protovalidate-$PROTOVALIDATE_VERSION/proto/protovalidate/buf/validate"
+proto_root="$extract_dir/protovalidate-$PROTOVALIDATE_VERSION/proto"
+schema_dir="$proto_root/protovalidate/buf/validate"
+harness_path="buf/validate/conformance/harness/harness.proto"
+harness_source="$proto_root/protovalidate-testing/$harness_path"
 
-if [ ! -d "$schema_dir" ] || [ ! -d "$protobuf_include/google/protobuf" ]; then
+if [ ! -d "$schema_dir" ] || [ ! -f "$harness_source" ] ||
+  [ ! -d "$protobuf_include/google/protobuf" ]; then
   printf 'Required proto sources were not found\n' >&2
   exit 1
 fi
@@ -44,6 +48,8 @@ fi
 rm -rf "$target_dir"
 mkdir -p "$target_dir/buf/validate"
 find "$schema_dir" -type f -name '*.proto' -exec cp {} "$target_dir/buf/validate" \;
+mkdir -p "$target_dir/$(dirname "$harness_path")"
+cp "$harness_source" "$target_dir/$harness_path"
 cp -R "$protobuf_include/google" "$target_dir/google"
 
 (

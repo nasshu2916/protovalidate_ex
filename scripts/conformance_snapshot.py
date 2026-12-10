@@ -134,7 +134,7 @@ def parse(log):
         raise ValueError("ケース数と終了記録が一致しません")
     if counts["skipped"]:
         raise ValueError("全件基準に skipped ケースを含められません")
-    return {"version": "1.2.2", "command": "mise run conformance:all", "counts": counts,
+    return {"version": "1.3.0", "command": "mise run conformance:all", "counts": counts,
             "reasons": REASONS, "failures": dict(sorted(cases.items()))}
 
 

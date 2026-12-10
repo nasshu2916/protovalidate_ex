@@ -60,7 +60,7 @@ CEL custom rules are enabled by default with the standard Celixir adapter. Set t
 
 ## Support
 
-The supported `buf.validate` schema version is 1.2.2. The [rule support table](docs/rule-support.md) distinguishes areas continuously checked by the official conformance suite from implemented areas for which full compatibility is not claimed. In particular, `string.pattern` and `bytes.pattern` use the BEAM regular expression engine instead of RE2; review the [compatibility policy](docs/compatibility.md) before using them.
+The supported `buf.validate` schema version is 1.3.0. The [rule support table](docs/rule-support.md) distinguishes areas continuously checked by the official conformance suite from implemented areas for which full compatibility is not claimed. In particular, `string.pattern` and `bytes.pattern` use the BEAM regular expression engine instead of RE2; review the [compatibility policy](docs/compatibility.md) before using them.
 
 ## Documentation
 
