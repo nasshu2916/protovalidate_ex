@@ -1,5 +1,5 @@
-efd6c65902bc7bfc30a3ed9515f6b8db204a2a4acb2fe253bf4149767407406b  ./buf/validate/conformance/harness/harness.proto
-a1dc1163ebac930b3b070655b91f2bc78df8b4aea940021661fe5ec7904a7b88  ./buf/validate/validate.proto
+b5cad8a7ef84c777aa7845fd37b4cb59a22fda108451e7876ba53ca5dcfd1e10  ./buf/validate/conformance/harness/harness.proto
+27e32fd4f04c45c6f7d7f5b4fc2d8a480d2023558258a6b569bd3e687808c02a  ./buf/validate/validate.proto
 bcf5de6ce463b1a38ff76b77955aa7e580b4ec12af34a927b1d45c9efb0faf66  ./google/protobuf/any.proto
 6d47d6272eb687c806b6feb08ef3925243c64ea076cd9440b783e27a7aec5502  ./google/protobuf/api.proto
 8f5ef6c36fad8e66e3347c0f8d8910dfb14239b8ccfd2a8d16dba8e775b57b7f  ./google/protobuf/compiler/plugin.proto

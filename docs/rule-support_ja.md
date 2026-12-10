@@ -1,6 +1,6 @@
 # ルール対応表
 
-対応する `buf.validate` スキーマは **1.2.2** です。`conformant` は公式 conformance の継続確認済み、`implemented` は実装済みであって領域全体の互換性を保証しないことを表します。
+対応する `buf.validate` スキーマは **1.3.0** です。`conformant` は公式 conformance の継続確認済み、`implemented` は実装済みであって領域全体の互換性を保証しないことを表します。
 
 | 領域 | 状態 | 範囲 |
 | --- | --- | --- |

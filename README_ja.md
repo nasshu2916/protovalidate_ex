@@ -68,7 +68,7 @@ CEL カスタムルールは標準の Celixir アダプターで既定有効で�
 
 ## 対応範囲
 
-対応する `buf.validate` スキーマは 1.2.2 です。公式 conformance で継続確認済みの範囲と、
+対応する `buf.validate` スキーマは 1.3.0 です。公式 conformance で継続確認済みの範囲と、
 実装済みだが完全互換を宣言していない範囲を[ルール対応表](docs/rule-support_ja.md)で公開しています。
 とくに `string.pattern` と `bytes.pattern` は RE2 ではなく BEAM の正規表現エンジンを使用するため、
 利用前に[互換性方針](docs/compatibility_ja.md)を確認してください。
